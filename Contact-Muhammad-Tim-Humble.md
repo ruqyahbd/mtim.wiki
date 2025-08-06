@@ -30,7 +30,7 @@ Muhammad Tim
 
 
 ## OLD page update - Jul 14, 2015
-### Contact Me
+_**Contact Me**_
 
 One of the things I've tried to do of late is to streamline the way people contact me. For this reason, I've deleted my Facebook account, and I no longer use my old phone number on a regular basis (if you have it, then whatsapp is usually the best way to get in touch).
 
