@@ -27,6 +27,9 @@
 9. [The Raaqi & His Family](https://github.com/ruqyahbd/mtim/wiki/Note:-The-Raaqi-&-His-Family) **
 10. [The Ruqyah Session](https://github.com/ruqyahbd/mtim/wiki/Note:-The-Ruqya-Session) **
 
+### Kalemah Workshop -
+1. [A Simple Guide to self Ruqyah](https://github.com/ruqyahbd/mtim/wiki/Note:-A-Simple-Guide-to-self-Ruqyah) **
+
 ## General Lectures 
 ### Lectures for non-Muslims
 
