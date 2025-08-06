@@ -3,7 +3,7 @@
 [menu-locgroup: primary]:/
 [order: 1]:/
 
-#Muhammad Tim Humble - muhammadtim.com
+# Muhammad Tim Humble - muhammadtim.com
 
 Assalāmu 'alaykum warahmatullāhi wa barakātuhu…
 
@@ -32,6 +32,9 @@ Please also check out the [notes section](http://notes.muhammadtim.com), current
 There's also a selection of [video lectures](/video), and you can [contact me](/contact).
 
 Finally, here is a selection of the last few blog posts, see the full [blog](/blog) for more:
+
+
+***
 
 <ul data-lift="blog.posts?max=3" style="list-style-type: none;">
     <li data-post="item">
