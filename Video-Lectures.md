@@ -1,4 +1,4 @@
-[title: Muhammad Tim Humble's Video Lectures - muhammadtim.com]
+[title: Muhammad Tim Humble's Video Lectures - muhammadtim.com]:/
 
 # Video Lectures
 
