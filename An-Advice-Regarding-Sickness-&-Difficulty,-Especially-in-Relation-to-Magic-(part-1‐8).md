@@ -56,7 +56,8 @@ Just as taqwā is a way out of every problem, as Allāh said:
 
 ***
 
-## Part Two: Knowledge & Action
+## Part Two: Knowledge & Action  
+([see index](#an-advice-regarding-sickness--difficulty-especially-in-relation-to-magic))
 
 Know – may Allāh have mercy on you – that knowledge comes before action. Allāh The Exalted said:
 
@@ -97,6 +98,7 @@ When a person knows that **"if Allāh touches you with harm, none can remove it
 ***
 
 ## Part Three: What Every Sick Muslim Needs to Know
+([see index](#an-advice-regarding-sickness--difficulty-especially-in-relation-to-magic))
 
 
 Know – may Allāh guide you to His straight path – that Allāh The Exalted has made seeking knowledge obligatory upon every Muslim man and woman. From this knowledge that Allāh has made obligatory are the Pillars of Islām and Imān. It is not enough for a Muslim to simply know of them; rather he or she must understand their meanings and conditions. For example, "I bear witness that there is no god worthy of worship except Allāh and I bear witness that Muhammad is the Messenger of Allāh" has a meaning which must be understood and it has conditions. From the meaning of "I bear witness that there is no god worthy of worship except Allāh" is that there is nothing on the face of this earth, nor in the heavens worthy of any kind of worship except Allāh; whether that is worship of the heart, like hope, fear and love, or whether worship of the tongue like _dhikr_ and _du’ā_, or worship of the limbs, like _sujood_ and _tawāf_. It doesn’t matter whether that thing which is worshipped besides Allāh is the most noble of the angels, or the greatest of the prophets. If those angels and prophets do not deserve even the tiniest amount of that worship, then there is no doubt that those things which have less status than them deserve none of it. This is the meaning of Allāh’s statement: 
@@ -165,8 +167,8 @@ You may ask ‘why explain qadar at all?’The answer is that when a Muslim beli
 
 ***
 
-
 ## Part Four: Du'a & Its Etiquettes
+([see index](#an-advice-regarding-sickness--difficulty-especially-in-relation-to-magic))
 
 
 All of this leads you to another pillar of a Muslim’s relationship with his or her Lord: thinking good of Allāh. Allāh The Exalted said in what the Prophet – may the peace and blessings of Allāh be upon him – narrated:
@@ -216,8 +218,8 @@ Don’t forget that there are times and etiquettes which will help your du’ā
 
 ***
 
-
 ## Part Five: Reliance and Medicine
+([see index](#an-advice-regarding-sickness--difficulty-especially-in-relation-to-magic))
 
 
 Another pillar of a Muslim’s relationship with his or her Lord is having complete trust in him. This has already been mentioned as one of the fruits of believing in qadar, but it deserves special attention. Look at the advice which the Messenger of Allāh – may the peace and blessings of Allāh be upon him – gave to ibn ‘Abbās – may Allāh be pleased with them both – when he said:
@@ -281,6 +283,8 @@ As for specific Islamic medicine, Ibn-ul-Qayyim has an entire volume of his book
 ***
 
 ## Part Six: The Prayer
+([see index](#an-advice-regarding-sickness--difficulty-especially-in-relation-to-magic))
+
 
 Before going any further, it is important to mention the issue of the prayer. The Messenger of Allāh – may the peace and blessings of Allāh be upon him – said, *"The difference between us and them is the prayer; whoever leaves it has disbelieved."* He also said, *"between a person and between shirk and kufr is leaving the prayer."* The scholars of Islām are in agreement in two things regarding leaving the prayer; that the person who leaves it, believing that they do not have to pray, or seeing themselves above prayer is a complete disbeliever, and that the person who leaves it out of laziness or weakness of faith has committed an act of disbelief. In these two points there is no doubt and no disagreement. The disagreement is only about whether that act of disbelief from the lazy person takes the person outside of Islām or not. *Ahl-us-Sunnah* are agreed that not every action of disbelief takes a person outside of Islām, just as they are agreed that a general statement ‘whoever does such-and-such is a disbeliever’ does not mean that we single out a certain person who does that action and call them a disbeliever.
 
@@ -308,6 +312,7 @@ One of the companions narrated that a sick man would "come dragging his feet bet
 ***
 
 ## Part Seven: The Plots of the Shaytān
+([see index](#an-advice-regarding-sickness--difficulty-especially-in-relation-to-magic))
 
 
 So, how does the shaytān affect the sick? The first thing that you have to understand is the aim of the shaytān in everything he does: that you worship something else with Allāh, so that you enter Hellfire with him forever. Allāh said:
@@ -369,7 +374,7 @@ In the case of pictures, if your house contains them, no angel will enter your h
 ***
 
 ## Part Eight: Magic & Magicians
-
+([see index](#an-advice-regarding-sickness--difficulty-especially-in-relation-to-magic))
 
 As for magic, you need to first understand its essence. Magic is a contract between the magician and the shaytān. The magician agrees to do something for the shaytān and in return the shaytān agrees to do something for the magician. This is the essence of magic. The best way to explain magic is to study Allāh’s statement:
 
