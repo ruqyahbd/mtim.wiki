@@ -259,13 +259,13 @@ In a short statement and a short time of only an hour, we wanted to give you a c
 but many of you may not understand what I'm getting at. If I was to quote all of the evidence for everything I would quote both the Quran and the prophet. 
 [...] Indeed that which the prophet Mohamed makes forbidden, is like what Allah makes forbidden. 
 
-**If Allah is neither male nor female why do we use him? **
+**If Allah is neither male nor female why do we use him?** 
 
 This is standard for Arabic language. Arabic isn't a language that has a word for it and we use it for things that don't have intelligence. 
 In the end it is not a respectable word to use for god and she would indicate god is feminine so he doesn't necessitate that god has a gender. 
 This is something that is a linguistic issue.
 
-** Is there any reason for the separation between women and men and is it the same when Muslims pray? **
+** Is there any reason for the separation between women and men and is it the same when Muslims pray?** 
 
 This is something that is mentioned in Islam not as an original ruling, but as a principle for stopping things that lead to things that are forbidden.
  In Islam there is a belief that if people mix and socialize in ways that they are not supposed to those may lead to relationships developing outside of marriage. 
@@ -278,7 +278,7 @@ I would refer you to talktoIslam.com. I apologize but I've got eight minutes.
 Can a Muslim woman be barefooted? 
 In all seriousness this is something that scholars disagreed over, I personally think it has to be covered. 
 
-**What do Muslims think about organ donations? **
+**What do Muslims think about organ donations?** 
 
 Islam allows organ donations within limits. There must be a real need for it, consent from the donor and it shouldn't cause any harm to him 
 and if the donor is dead it has to be done with utmost respect for the body. I highly recommend Islamqa.com,
@@ -294,14 +294,14 @@ That's why slavery among human beings it is something that is dispraised. God is
  No. We have a verse in the Quran that says, wherever you turn your face you will find god. If a Muslim didn't know where [...] was, this is not a problem. 
 The prayer direction unifies the Muslims. God is above the heavens. I'll answer this question out of fairness and I will try to answer it in the most appropriate way possible.
 
-** What does Islam think about gay people? **
+** What does Islam think about gay people?** 
 
 It's become very difficult to express opposition to homosexuality without being considered to be an extremist. 
 Islam doesn't allow it and considers it to be sinful. It is difficult for me to say any more about this topic, it is an extremely sensitive topic. 
 In our life in the UK I've met many gay people, I had a good chat with Jonathan Miles, he is a gay man, and we came across this topic and he was surprised that I told him he could become a Muslim. Islam doesn't approve of it, however we certainly don't call forth any violence against gay people and this is illegal and we are required to abide by that. 
 Is it ok if another Muslim is believing something is not right in Islam but you keep quiet? In Islam you are required to advise your brothers and sisters, you are required to prevent them from making mistakes. 
 
-**What does Islam teach about forgiveness? **
+**What does Islam teach about forgiveness?** 
 
 That god forgives everything if you repent from it, feel sorry for it and make right whatever wrong you have done. A just god is the one who punishes those who deserve to be punished an forgives those who deserve to be forgiven. Are there any circumstances whereby a man does not have to obey his mother? Only if his mother commands him to do something that is disobedience to god. Anyone who commands you whoever they are to do something against god you're not allowed to do it. If they are asking you to do something within the command of god then a person is required to obey them to the best of their ability. If a woman is working in a certain profession that requires her to dress in an un-Islamic way... There is a rule about the necessity, when there is a necessity to do something, Islam allows that, but it has to be judged whether or not is real or if a solution can be found.
 I really do apologies for zooming through the question, but that's the best that I could do in a very short time. 
