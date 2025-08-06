@@ -8,7 +8,8 @@
 <p><a href="https://github.com/ruqyahbd/mtim/wiki/Notes-index">[Back to Notes Index]</a></p>
 </div>
 
-#Magic & The Magician
+# Magic & The Magician
+
 <sup>Version 1.1</sup>
 
 ## The History of Magic
