@@ -121,7 +121,7 @@ From the benefits of these hadeeth:
 2. That most of the people of this ummah will die from it.
 3. The etiquette of saying 'the will of Allah, and then...', like saying, "the person was saved by the will of Allah and then your help."
 
-##Diagnosing the Evil Eye
+## Diagnosing the Evil Eye
 
 
 * Signs of the evil eye include someone with some praiseworthy attribute being affected in that attribute, or becoming suddenly very sick. For example, a person with a beautiful recitation suddenly being unable to recite, or a beautiful child suddenly becoming very sick.
@@ -130,7 +130,7 @@ From the benefits of these hadeeth:
 * Is often much more easily diagnosed from the circumstances. For example, a person went to a wedding, or walked past a group of people, and they were struck. This is much more likely to be the evil eye than anything else.
 * It can often be combined with other problems (like magic), can be an initial vulnerability that leads to possession.
 
-##What If a Person Refuses to Wash?
+## What If a Person Refuses to Wash?
 
 * We have already heard that it is an obligation for a person to make ghusl or wudoo', whether or not they believe that they are the culprit.
 * However, some ignorant or evil people will refuse.
@@ -138,13 +138,10 @@ From the benefits of these hadeeth:
 * This has been tried and tested and proven to be effective.
 * However, we don't advise using it, except in the most extreme and needy circumstances, and certainly not as a replacement for the methods mentioned in the Sunnah.
 
-##Miscellaneous Issues Relating to the Evil Eye
+## Miscellaneous Issues Relating to the Evil Eye
 
 * If the evil eye happens when amongst a group of people, it is worth considering asking all of them to make wudoo', if the number is small enough, and then using the water one by one, or combining the water.
 * The evil eye happens to objects as well as people. However, the washing or ruqyah should be done upon the owner of the object, not the object itself, because the jealousy is aimed towards the owner, and if the object were sold, it would likely be fine. 
 * Some of the scholars held the opinion that the jinn can give the evil eye, and while this requires further research, there is some evidence to suggest that this is the case.
 * There is a weak hadeeth which suggests that the shaytaan can follow the evil eye, and therefore that the person becomes vulnerable to being afflicted by the shaytaan. Experience suggests that this is true - and Allah knows best.
 * There are some extreme forms of the evil eye; perhaps the most extreme of all are people who know that they give the evil eye, and they intend to do so. We have even heard of cases where people take money to afflict others, and this is similar to magic.
-
-<hr/>
-<sup><div id="footnotes" class="footnoteholder"></div></sup>
