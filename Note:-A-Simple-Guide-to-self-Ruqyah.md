@@ -411,7 +411,7 @@ f) Kul aaudhu birabbi-naas
 
 g)
 
-### “‏ اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا ‏”
+ **“‏ اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا ‏”**
 
 _Allahuma rabbi-nas adhhabal ba’sa, ashfi wa anta al-shafi,_  
 _la shifa’ illa shifa’uka shifa’ la yughadiru saqama._
@@ -423,7 +423,7 @@ In-book reference : Book 76, Hadith 58
 
 h)
 
-### **” بِاسْمِ اللَّهِ أَرْقِيكَ مِنْ كُلِّ شَىْءٍ يُؤْذِيكَ مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ اللَّهُ يَشْفِيكَ بِاسْمِ اللَّهِ أَرْقِيكَ “**
+ **” بِاسْمِ اللَّهِ أَرْقِيكَ مِنْ كُلِّ شَىْءٍ يُؤْذِيكَ مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ اللَّهُ يَشْفِيكَ بِاسْمِ اللَّهِ أَرْقِيكَ “**
 
 _Bismillahi arqika, min kulli shay’in yu’dhika, min sharri kulli nafsin aw ‘ayni hasidi,  
 Allahu yashfika, bismillahi arqika_
@@ -436,7 +436,7 @@ In-book reference : Book 39, Hadith 54
 
 i)
 
-### **” بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم “**
+ **” بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم “**
 
 _Bismillah illadhi la yadurru ma’a ismihi shay’un fi’l-ard wa la fi’l-sama’ wa huwa al-samee’ ul-‘aleem_
 
@@ -446,7 +446,7 @@ At-Tirmidhi said: It is hasan saheeh ghareeb. It was classed as saheeh by Ibn al
 
 j)
 
-### ” أعوذ بكلمات الله التامات من شر ما خلق “
+ **” أعوذ بكلمات الله التامات من شر ما خلق “**
 
 _‘A’oodhu bi kalimaat Allaah al-taammah min sharri ma khalaq_
 
@@ -458,7 +458,7 @@ k)
 
 It is related that Ibn ‘Abbas said, “The Prophet, may Allah bless him and grant him peace, used to seek refuge for al-Hasan and al-Husayn (when they were small). He said, Your fore father (Ibraheem A.S) used to seek refuge – with it for Isma’il and Ishaq, and this is the dua the prophet s.a.w recited for them:
 
-### **” أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ “**
+ **” أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ “**
 
 _Aoodhu bi kalimaat-illaahit taammati min kulli shaytaanin wa haammatin wa min kulli ‘aynin laammah_
 
@@ -467,8 +467,7 @@ _I seek refuge with the perfect words of Allah from every Shaytan and poisonous 
 \[Ref: Narrated by Al Bukhari – Hadith no. 3191\]
 
 l)
-
-###   
+  
 **أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّةِ مِنْ غَضَبِهِ، وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ، وَأَنْ يَحْضُرُونِ**
 
 _Audhu bi kalimati’ llahi’t-tammati min ghadabihi wa iqabihi wa sharri ibadihi wa min hamazati’ sh-shayatin wa an yahdurun_
@@ -479,7 +478,7 @@ _I seek refuge in the perfect words of Allah from His wrath and punishment, from
 
 m)
 
-### **” بِاسْمِ اللهِ يُبْرِيكَ وَمِنْ كُلِّ دَاءٍ يَشْفِيكَ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ وَمِنْ شَرِّ كُلِّ ذِي عَيْنٍ** **“**
+ **” بِاسْمِ اللهِ يُبْرِيكَ وَمِنْ كُلِّ دَاءٍ يَشْفِيكَ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ وَمِنْ شَرِّ كُلِّ ذِي عَيْنٍ **“**
 
 _Bismillahi yubreeka wa min kulli daa’in yashfeeka wa min sharri haasidin iza hasad wa min sharri kulli zhi-‘ayn_
 
@@ -489,7 +488,7 @@ _In the name of Allah, may He cure you from all kinds of illnesses and safeguard
 
 n)
 
-### **” أَسْـأَلُ اللهَ العَـظيـم، رَبَّ العَـرْشِ العَـظيـم أَنْ يَشْفِيَكَ “**
+ **” أَسْـأَلُ اللهَ العَـظيـم، رَبَّ العَـرْشِ العَـظيـم أَنْ يَشْفِيَكَ “**
 
 _‘As’alullaahal-‘Adheema Rabbal-‘Arshil-‘Adheemi ‘an yashfiyaka  
 (Recite 7 times)_
@@ -500,7 +499,7 @@ _I ask Almighty Allah, Lord of the Magnificent Throne, to make you well._
 
 o)
 
-### **(بِسْمِ اللهِ ” (ثلاث مرات “**
+ **(بِسْمِ اللهِ ” (ثلاث مرات “**
 
 **(أَعُوذُ بِاللهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ ” (سبع مرات “**
 
@@ -518,7 +517,10 @@ _“I seek refuge with Allah and His omnipotence from the evil of what I feel an
 
 Make sure you are making the following changes depending on who you are reading the above dua’s for, this basically means ‘I seek refuge from Allah for you’:
 
-![Capture](https://hereforthehereafter.com/wp-content/uploads/2019/05/capture.png)
+For yourself: أَعُوذُ
+For one man: أُعِيذُكَ
+For one woman: أُعِيذُكِ
+For a group: أُعِيدُكُمْ
 
 If you like you can repeat an Ayah. Like some of the scholars used to do.
 
@@ -634,6 +636,9 @@ Those are the ones upon whom are blessings from their Lord and mercy.
 And it is those who are the \[rightly\] guided.  
 \[Surat Al Baqarah: Ayahs 155-157\]**
 
+
+***
+Supportive links: 
 \[1\] [A Simple guide to Self Ruqyah video](https://www.youtube.com/watch?v=m7TLr0X__7w)
 
 \[2\] [https://islamqa.info/en/answers/951/what-is-aqeedah](https://islamqa.info/en/answers/951/what-is-aqeedah)
