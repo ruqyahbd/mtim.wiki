@@ -5,8 +5,21 @@
 
 # An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
 
-***
+This is a long piece which I wrote to one of my first ruqyah patients. I think it is - by the grace of Allāh - beneficial for any person experiencing hardship or difficulty in their lives, especially due to sickness, and even more so when that sickness is caused by the jinn, magic & the evil eye.
 
+I've broken it down into a number of sections (they're supposed to be read in order):
+
+1. [The Importance of Taqwā](#part-one-taqwā)
+2. [Knowledge & Action](#part-two-knowledge--action)
+3. [What Every Sick Muslim Needs to Know](#part-three-what-every-sick-muslim-needs-to-know)
+4. [Du'a & Its Etiquettes](#part-four-dua--its-etiquettes)
+5. [Reliance & Medicine](#part-five-reliance-and-medicine)
+6. [The Prayer](#part-six-the-prayer)
+7. [Plots of the Shaytān](#part-seven-the-plots-of-the-shaytān)
+8. [Magic & Magicians](#part-eight-magic--magicians)
+
+
+***
 
 ## Part One: Taqwā
 
