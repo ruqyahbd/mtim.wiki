@@ -2,11 +2,11 @@
 [date: 2015-08-24]:/
 [title: Confusion Over How to Seek Blessings for Someone to Prevent the Evil Eye]:/
 
-#### Question
+_**Question**_
 
 In one of your videos, you advised people to say *Tabārak Allāh*, or to say *Mā shā' Allāh*, in order to avoid giving someone the evil eye. Other speakers have said that this is incorrect, and that you should say: *Bārak Allāhu feek*, or *Allāhumma Bārik lahu*. Which is correct?
 
-#### Answer
+_**Answer**_
 
 The video that the questioner is referring to is an old video, which is unedited. In the early years of speaking, I did not used to take control of the videos that were made, and I used to allow the various *masaajid* and centres to post the video on their own accounts, without prior checking. It is only in the last year or so that I have been more cautious, and requested that I watch all videos prior to public release.
 
