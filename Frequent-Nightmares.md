@@ -2,11 +2,11 @@
 [date: 2015-08-24]:/
 [title: Frequent Nightmares]:/
 
-#### Question
+_**Question**_
 
 What is your advice to people who suffer from frequent nightmares. Can these be symptoms of a more serious problem?
 
-#### Answer
+_**Answer**_
 
 There is no doubt that nightmares are from the shayṭān. The link between them and the shayṭān means that they can also be a symptom of a more serious problem. Generally, if the nightmares are varied and infrequent, there is not too much to worry about. However, very frequent nightmares, nightmares which repeat over and over again, and nightmares that contain signs of an affliction are all symptoms which should be checked out. At the same time, there are other possibilities, and diagnosis should never be made on the basis of nightmares alone.
 
