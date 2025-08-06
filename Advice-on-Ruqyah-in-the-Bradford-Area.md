@@ -1,11 +1,8 @@
 [title: A Reference for Sisters Seeking Advice on Ruqyah in the Bradford Area  - muhammadtim.com]:/
 [menu-locgroup: hidden]:/
 
-<head_merge>
-	<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
-</head_merge>
 
-#A Reference for Sisters Seeking Advice on Ruqyah in the Bradford Area
+# A Reference for Sisters Seeking Advice on Ruqyah in the Bradford Area
 
 From the blessings of Allāh that I remind myself of is being able to travel all over the UK, and indeed all over the world, as part of *da'wah* related activities. During those trips, I have dealt with many *ruqyah* cases; offering advice and support to the best of my ability. 
 
