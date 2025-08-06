@@ -2,6 +2,8 @@
 [date: 2015-08-13]:/
 [title: How Do I Know That My Treatment is Complete?]:/
 
+# How Do I Know That My Treatment is Complete?
+
 _**Question**_
 
 I've been doing ruqyah for some time, and my symptoms have improved. How do I know when my treatment is complete, and when should I stop doing ruqyah?
