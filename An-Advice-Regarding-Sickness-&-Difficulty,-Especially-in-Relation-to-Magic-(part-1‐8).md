@@ -3,66 +3,13 @@
 [alias: /advice/8]:/
 [alias: /articles/advice/8]:/
 
+# An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
 
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
-
-##Part Eight: Magic & Magicians
-<br/>
-
-As for magic, you need to first understand its essence. Magic is a contract between the magician and the shaytān. The magician agrees to do something for the shaytān and in return the shaytān agrees to do something for the magician. This is the essence of magic. The best way to explain magic is to study Allāh’s statement:
+***
 
 
->**"And they followed [instead] what the devils had recited during the reign of Sulaymān. It was not Sulaymān who disbelieved, but the devils disbelieved, teaching people magic and that which was revealed to the two angels at Babylon, Harut and Marut. But the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve [by practicing magic]." And [yet] they learn from them that by which they cause separation between a man and his wife. But they do not harm anyone through it except by permission of Allāh . And the people learn what harms them and does not benefit them. But they certainly knew that whoever purchased the magic would not have in the Hereafter any share. And wretched is that for which they sold themselves, if they only knew."**
+## Part One: Taqwā
 
-
-This āyah explains the foundations of magic and can be summarised briefly in five points:
-
-1. Magic is a type of knowledge that can be learned. The proof: **"teaching people magic"**; **"And [yet] they learn from them"**
-2. Magic cannot be learned without disbelieving in Allāh The Most High. In fact it cannot be learned without going to an extreme level of disbelief. The proof: **"so do not disbelieve";"would not have in the Hereafter any share"and in the next āyah:"And if they had believed and feared Allāh, then the reward from Allāh would have been [far] better, if they only knew."**
-One of the scholars who works in Saudi Arabia capturing magicians told an audience that he found a magician who had repented to Allāh – and how few they are! He asked him what he had to do to learn magic. He said that his teacher told him to go to a dark, far away place. Then he sat in a circle and he was not allowed to get up for any reason. He had to make the condition that he would go to the toilet in this circle and then sleep in the same place. He said that he never prayed even a single prayer. On top of that the shaytān ordered him to disgrace the Qur’ān – the shaykh said that this takes many forms, including using the Qur’ān for toilet paper, putting it under shoes, and writing āyāt in blood – and I have seem some examples of this – may Allāh disgrace them! The shaytān did not stop there. He told this magician that he had to commit zinā with one of his mahārim (i.e., His mother, sister, aunt etc). The magician said that he could not do that but the shaytān told him it was a condition. The magician finished by saying that when he did that, he became the biggest magician in the region. This story is not something rare or unusual. Rather, this is the condition of all of the magicians; you find them covered in every kind of impurity and performing actions that even animals would not do. The more they do, the more the shaytān does for them. This also makes it clear to you how ignorant the people are who say there is such a thing as "white magic" or "good magic". Rather, every form of magic is disbelief and every magician is a disbeliever. Some people say that Imām Ash-Shāfi’ee – may Allāh have mercy on him – said that not every type of magic is disbelief. This is not true. The imām was referring to making potions and performing tricks, which are not considered as proper magic by anyone (even though they are harām because they lead to magic). In terms of proper magic he was with the rest of the ummah in declaring all magic to be disbelief.
-3. Magic has a real effect on people. It is not just an illusion as some of the misguided people said. In reality magic can kill, it can make people sick, it can separate between husband and wife and it can break up families. The proof: **"And [yet] they learn from them that by which they cause separation between a man and his wife."**
-4. No matter how strong the magic is: **"they do not harm anyone through it except by permission of Allāh"** and this returns you back to the principle that the plot of the shaytān is weak, no matter how strong the magic is.
-5. Magic is something that harms and never benefits. The proof: **"And the people learn what harms them and does not benefit them."** It harms the person who magic has been done to, it harms their families, it harms the community and it even harms the magician. It harms the soul and it harms the body. And we have heard of many magicians who were forced to do magic upon themselves to please the shaytān.
-
-
-As for protection from magic; the previously mentioned points about protection from the shaytān apply and in addition to them:
-
-1. Ruqyah. The important thing is that the effect of ruqyah is not from the recitation of the reader – it is from the speech of the Most High.
-2. Eating seven dates in the morning when you wake up. The Messenger of Allāh – may the peace and blessings of Allāh be upon him – said that whoever does that will not be harmed by magic on that day. There is some difference of opinion about the type of date. In some opinions ‘’Ajwah dates from ‘Aaliyat-ul-Madinah’ are mentioned, in others ‘Madinah dates’ and in others ‘dates’. It seems that the best opinion is to use ‘Ajwah dates from specific area of Madinah called ‘Aaliyat-ul-Madinah.If they are not available, then any ‘Ajwah dates. If they are not available, then any Madinah dates, and if not then any dates which are available, and Allāh knows best. It is very important that when doing this the person trusts in Allāh and believes what the Messenger of Allāh said – may the peace and blessings of Allāh be upon him.Allāh said about His Messenger,"Nor does he speak from [his own] desire. It is not but a revelation that is revealed."
-
-
-There are some other issues with regard to magic.
-
-1. You can never cure magic using magic. This is something that has become famous amongst the general population and it is the basis of many so-called ‘religious people’ who remove magic. They do so by making a counter agreement with the shaytān to remove the first magic. Anyone who Allāh has given the blessing of intelligence would realise that this is replying to disbelief with disbelief as Allāh says, "**And the people learn what harms them and does not benefit them."** 
-2. The ruling of watching magic, reading horoscopes, tarot cards, fortune-tellers etc. The Messenger of Allāh – may the peace and blessings of Allāh be upon him – said,*"Whoever goes to a fortune-teller and asks him about something, his prayer will not be accepted for forty days; and if he believes him then he has disbelieved in what was revealed to Muhammad."* Therefore, the ruling is as follows; whoever watches magic (including TV), reads a horoscope, goes to a fortune-teller, even out of curiosity, but does not believe in them, their prayer is not accepted for forty days – and it is still obligatory for them to pray. If they believe or are pleased with even a single word, they have committed disbelief; if they die upon that then they die as a non-Muslim and will not ever leave the hellfire. But what about magic on TV? Magic on TV is of two types: that which is known to be done by camera tricks, and that which is doubtful or believed to be real magic. As for the second type, the ruling is the same as going to a magician. As for magic that is known to be camera tricks, watching it is harām. This is because it leads to a love of magic and may even make a person think lightly of magic, or consider learning magic in the future. The general rule is that whatever leads to something takes the same ruling as the thing which it leads to – and therefore there is no doubt that it is harām.
-
-As for distinguishing a magician from an honest person who performs ruqyah, there are many signs – although they are not always easy to see and the best way is to avoid going to these people at all, or if you must do so, going to the people who are known for their love of the sunnah. From the signs of a magician are:
-• Asking names, especially the name of the sick person’s mother
-• Asking for huge amounts of money in order to cure
-• Giving charms, potions, and speaking words which are not understood
-• Asking for animals to be slaughtered, often in particular places
-• Asking for an item of the sick person or their family, such as clothes, hair etc.
-However, you must bear in mind that many magicians conceal these signs, and many of them are from the most ‘religious’ of people in their appearance. One of our teachers told us that there was a magician who used to pray five times every day in the Mosque. He used to come even before the mu’addhin. When he was caught they asked him about it and he replied that the shaytān ordered him to go and pray – but without wudoo’. In this way people are fooled into thinking these so called ‘healers’ are the friends of Allāh, when in fact they are from His greatest enemies.
-
-This is what Allāh has made easy for me to mention. I ask Him by every one of His Names; which He named Himself, or sent down in His book, or taught any of His servants, or kept concealed in the knowledge of the unseen which is with Him, to grant us the highest level of His paradise and to allow us to enter it without any punishment or reckoning. And I ask Him by the fact that His mercy encompasses every thing, to cure us all of our sicknesses – those in our bodies and those in our hearts – and to make our path easy for us, and to give us the strength to fight against magic and the evil magicians who practice it. He is able to do all things. May peace and blessings upon our Messenger Muhammad, and upon his family and his companions and all those who follow them until the Last Day.
-
->**"Glorified be your Lord, the Lord of Honour and Power! (He is free) from what they attribute unto Him! And peace be upon the messengers. And praise to Allāh, Lord of the worlds."**
-
-Muhammad Tim Humble
-
-<p style="text-align:center">[Go Back](/advice/7) or [View the Contents Page](/anadvice)
-
-[title: Advice Part One: Taqwā - muhammadtim.com]:/
-[menu-locgroup: advices]:/
-[alias: /advice/1]:/
-[alias: /articles/advice/1]:/
-
-
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
-
-##Part One: Taqwā
-
-<br/>
 <p style="text-align:center;"><strong>In the name of Allāh, The Most Merciful, The Bestower of Mercy</strong></p>
 
 All praise is due to Allāh alone. We praise Him, we seek His help, and we ask for His forgiveness. Whomsoever Allāh guides, there is none who can misguide him, and whomsoever Allāh misguides, there is none who can guide him. I bear witness that there is no god worthy of worship except Allāh, alone and with no partner; and I bear witness that Muhammad – may the peace and blessings of Allāh be upon him – is Allāh’s slave and final messenger.
@@ -92,18 +39,12 @@ Just as taqwā is a way out of every problem, as Allāh said:
 
 >**"And whoever has taqwā of Allāh - He will make for him a way out [from every difficulty], and provide for him from [sources] he never could imagine. And whoever relies upon Allāh - then He is sufficient for him. Indeed, Allāh will accomplish His purpose. Allāh has already set for everything a [decreed] extent."**
 
-<p style="text-align:center">[Continue Reading](/advice/2) or [Go Back](/anadvice)
-
-[title: Advice Part Two: Knowledge & Action - muhammadtim.com]:/
-[menu-locgroup: advice]:/
-[alias: /advice/2]:/
-[alias: /articles/advice/2]:/
 
 
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
+***
 
-##Part Two: Knowledge & Action
-<br/>
+## Part Two: Knowledge & Action
+
 Know – may Allāh have mercy on you – that knowledge comes before action. Allāh The Exalted said:
 
 >**"So know, [O Muhammad], that there is no god except Allāh and ask forgiveness for your sin".**
@@ -140,18 +81,11 @@ When a person knows that *"Allāh is Shy when His servant raises his hands to H
 When a person knows that **"if Allāh touches you with harm, none can remove it but He, and if He touches you with good, then He is Able to do all things"**, their heart becomes free of relying upon anyone except Allāh. When they are in need they turn to him alone, and when they are in touched by hardship they know that nobody can remove their hardship except Him. One of our scholars – may Allāh preserve him – said that whenever he got in a difficult situation he used to read this āyah, and he never read it except that Allāh made a way out for him from his difficulty. And there is no doubt that all of this depends on a person knowing his or her Lord.
 
 
-<p style="text-align:center">[Continue Reading](/advice/3), [Go Back](/advice/1), or [View the Contents Page](/anadvice)
+***
 
-[title: Advice Part Three: What Every Sick Muslim Needs to Know - muhammadtim.com]:/
-[menu-locgroup: advice]:/
-[alias: /advice/3]:/
-[alias: /articles/advice/3]:/
+## Part Three: What Every Sick Muslim Needs to Know
 
 
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
-
-##Part Three: What Every Sick Muslim Needs to Know
-<br/>
 Know – may Allāh guide you to His straight path – that Allāh The Exalted has made seeking knowledge obligatory upon every Muslim man and woman. From this knowledge that Allāh has made obligatory are the Pillars of Islām and Imān. It is not enough for a Muslim to simply know of them; rather he or she must understand their meanings and conditions. For example, "I bear witness that there is no god worthy of worship except Allāh and I bear witness that Muhammad is the Messenger of Allāh" has a meaning which must be understood and it has conditions. From the meaning of "I bear witness that there is no god worthy of worship except Allāh" is that there is nothing on the face of this earth, nor in the heavens worthy of any kind of worship except Allāh; whether that is worship of the heart, like hope, fear and love, or whether worship of the tongue like _dhikr_ and _du’ā_, or worship of the limbs, like _sujood_ and _tawāf_. It doesn’t matter whether that thing which is worshipped besides Allāh is the most noble of the angels, or the greatest of the prophets. If those angels and prophets do not deserve even the tiniest amount of that worship, then there is no doubt that those things which have less status than them deserve none of it. This is the meaning of Allāh’s statement: 
 
 >**"So whoever disbelieves in false gods and believes in Allāh has grasped the most trustworthy handhold that will never break…"**
@@ -215,18 +149,12 @@ You may ask ‘why explain qadar at all?’The answer is that when a Muslim beli
 7. There is a level of belief in qadar that is even higher than being patient; to be content with what happens to you as a result of qadar, and finally to be happy with what happens to you because you know that Allāh is the one who decreed it for you; that is the highest level of belief in qadar.
 8. It allows you to be satisfied with what you have, and to be far away from jealousy, because you could not have got what the other person had and they could not have got what you have, and you know that every single form of good is from Allāh and He gives it to whoever He wills. Allāh said, **"And do not wish for that by which Allāh has made some of you exceed others. For men is a share of what they have earned, and for women is a share of what they have earned. And ask Allāh of his bounty. Indeed Allāh is ever, of all things, Knowing."**
 
-<p style="text-align:center">[Continue Reading](/advice/4), [Go Back](/advice/2), or [View the Contents Page](/anadvice)
 
-[title: Advice Part Four: Du'a & Its Etiquettes - muhammadtim.com]:/
-[menu-locgroup: advice]:/
-[alias: /advice/4]:/
-[alias: /articles/advice/4]:/
+***
 
 
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
+## Part Four: Du'a & Its Etiquettes
 
-##Part Four: Du'a & Its Etiquettes
-<br/>
 
 All of this leads you to another pillar of a Muslim’s relationship with his or her Lord: thinking good of Allāh. Allāh The Exalted said in what the Prophet – may the peace and blessings of Allāh be upon him – narrated:
 
@@ -272,18 +200,13 @@ As for the head of this bird, it is the love of Allāh. Allāh said,:
 
 Don’t forget that there are times and etiquettes which will help your du’ā to be answered; being in a state of wudoo’, raising your hands (in individual du’ā or du’ā for rain), making du’ā between the adhān and the iqāmah, and in the last third of the night, and in the pause between the two khutbahs in Jumu’ah. This is a long topic and I recommend referring to the tips page, [here](http://duas.com/tips.php).
 
-<p style="text-align:center">[Continue Reading](/advice/5), [Go Back](/advice/3), or [View the Contents Page](/anadvice)
 
-[title: Advice Part Five: Reliance and Medicine - muhammadtim.com]:/
-[menu-locgroup: advice]:/
-[alias: /advice/5]:/
-[alias: /articles/advice/5]:/
+***
 
 
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
+## Part Five: Reliance and Medicine
 
-##Part Five: Reliance and Medicine
-<br/>
+
 Another pillar of a Muslim’s relationship with his or her Lord is having complete trust in him. This has already been mentioned as one of the fruits of believing in qadar, but it deserves special attention. Look at the advice which the Messenger of Allāh – may the peace and blessings of Allāh be upon him – gave to ibn ‘Abbās – may Allāh be pleased with them both – when he said:
 
 
@@ -341,18 +264,10 @@ The best form of medicine is to join between Islamic medicine and modern medicin
 
 As for specific Islamic medicine, Ibn-ul-Qayyim has an entire volume of his book *Zād-ul-Ma’ād* dedicated to Islamic medicine, both general and specific. Parts of this have been summarised in the book The Medicine of the Prophet. However not all of the narrations are authentic. Therefore, it is a good idea to cross-reference it along with going back to Zād-ul- Ma’ād – see the book list at the end.
 
-<p style="text-align:center">[Continue Reading](/advice/6), [Go Back](/advice/4), or [View the Contents Page](/anadvice)
 
-[title: Advice Part Six: The Prayer - muhammadtim.com]:/
-[menu-locgroup: advice]:/
-[alias: /advice/6]:/
-[alias: /articles/advice/6]:/
+***
 
-
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
-
-##Part Six: The Prayer
-<br/>
+## Part Six: The Prayer
 
 Before going any further, it is important to mention the issue of the prayer. The Messenger of Allāh – may the peace and blessings of Allāh be upon him – said, *"The difference between us and them is the prayer; whoever leaves it has disbelieved."* He also said, *"between a person and between shirk and kufr is leaving the prayer."* The scholars of Islām are in agreement in two things regarding leaving the prayer; that the person who leaves it, believing that they do not have to pray, or seeing themselves above prayer is a complete disbeliever, and that the person who leaves it out of laziness or weakness of faith has committed an act of disbelief. In these two points there is no doubt and no disagreement. The disagreement is only about whether that act of disbelief from the lazy person takes the person outside of Islām or not. *Ahl-us-Sunnah* are agreed that not every action of disbelief takes a person outside of Islām, just as they are agreed that a general statement ‘whoever does such-and-such is a disbeliever’ does not mean that we single out a certain person who does that action and call them a disbeliever.
 
@@ -376,18 +291,12 @@ One of the companions narrated that a sick man would "come dragging his feet bet
 
 >*"Do not prevent the female servants of Allāh from going to the mosques of Allāh, but their houses are better for them".*
 
-<p style="text-align:center">[Continue Reading](/advice/7), [Go Back](/advice/5), or [View the Contents Page](/anadvice)
 
-[title: Advice Part Seven: The Plots of the Shaytān - muhammadtim.com]:/
-[menu-locgroup: advice]:/
-[alias: /advice/7]:/
-[alias: /articles/advice/7]:/
+***
+
+## Part Seven: The Plots of the Shaytān
 
 
-#An Advice Regarding Sickness & Difficulty, Especially in Relation to Magic
-
-##Part Seven: The Plots of the Shaytān
-<br/>
 So, how does the shaytān affect the sick? The first thing that you have to understand is the aim of the shaytān in everything he does: that you worship something else with Allāh, so that you enter Hellfire with him forever. Allāh said:
 
 >**"[shaytān] said, ‘Because You have put me in error, I will surely sit in wait for them on Your straight path. Then I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful [to You].’"**
@@ -443,4 +352,49 @@ As for that which is purely from Qur’ān, the scholars differed regarding it.
 At this point there is something very important to mention; it could be said: ‘but I know so and so who wore a charm and they were cured’. I reply that I have no doubt about this. Remember that the number one aim of the shaytān is to make you disbelieve in Allāh. As soon as you trust in the charm you have disbelieved, or come close to disbelief, and therefore the shaytān’s work is done – he will quite happily leave. Even when being defeated, the shaytān tries the same trick. Often he will say to a person doing ruqyah, "I will leave for your sake." If that person agrees the shaytān is happy and will often leave. However, when you reply, "no you will leave for Allāh’s sake," you find him much less co-operative! This explains the Christian missionaries who remove the shaytān ‘in the name of Jesus’ and so on.
 In the case of pictures, if your house contains them, no angel will enter your house and therefore your house will be a home for the shaytān – no matter what other things you do to keep him out.
 
-<p style="text-align:center">[Continue Reading](/advice/8), [Go Back](/advice/6), or [View the Contents Page](/anadvice)
+
+***
+
+## Part Eight: Magic & Magicians
+
+
+As for magic, you need to first understand its essence. Magic is a contract between the magician and the shaytān. The magician agrees to do something for the shaytān and in return the shaytān agrees to do something for the magician. This is the essence of magic. The best way to explain magic is to study Allāh’s statement:
+
+
+>**"And they followed [instead] what the devils had recited during the reign of Sulaymān. It was not Sulaymān who disbelieved, but the devils disbelieved, teaching people magic and that which was revealed to the two angels at Babylon, Harut and Marut. But the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve [by practicing magic]." And [yet] they learn from them that by which they cause separation between a man and his wife. But they do not harm anyone through it except by permission of Allāh . And the people learn what harms them and does not benefit them. But they certainly knew that whoever purchased the magic would not have in the Hereafter any share. And wretched is that for which they sold themselves, if they only knew."**
+
+
+This āyah explains the foundations of magic and can be summarised briefly in five points:
+
+1. Magic is a type of knowledge that can be learned. The proof: **"teaching people magic"**; **"And [yet] they learn from them"**
+2. Magic cannot be learned without disbelieving in Allāh The Most High. In fact it cannot be learned without going to an extreme level of disbelief. The proof: **"so do not disbelieve";"would not have in the Hereafter any share"and in the next āyah:"And if they had believed and feared Allāh, then the reward from Allāh would have been [far] better, if they only knew."**
+One of the scholars who works in Saudi Arabia capturing magicians told an audience that he found a magician who had repented to Allāh – and how few they are! He asked him what he had to do to learn magic. He said that his teacher told him to go to a dark, far away place. Then he sat in a circle and he was not allowed to get up for any reason. He had to make the condition that he would go to the toilet in this circle and then sleep in the same place. He said that he never prayed even a single prayer. On top of that the shaytān ordered him to disgrace the Qur’ān – the shaykh said that this takes many forms, including using the Qur’ān for toilet paper, putting it under shoes, and writing āyāt in blood – and I have seem some examples of this – may Allāh disgrace them! The shaytān did not stop there. He told this magician that he had to commit zinā with one of his mahārim (i.e., His mother, sister, aunt etc). The magician said that he could not do that but the shaytān told him it was a condition. The magician finished by saying that when he did that, he became the biggest magician in the region. This story is not something rare or unusual. Rather, this is the condition of all of the magicians; you find them covered in every kind of impurity and performing actions that even animals would not do. The more they do, the more the shaytān does for them. This also makes it clear to you how ignorant the people are who say there is such a thing as "white magic" or "good magic". Rather, every form of magic is disbelief and every magician is a disbeliever. Some people say that Imām Ash-Shāfi’ee – may Allāh have mercy on him – said that not every type of magic is disbelief. This is not true. The imām was referring to making potions and performing tricks, which are not considered as proper magic by anyone (even though they are harām because they lead to magic). In terms of proper magic he was with the rest of the ummah in declaring all magic to be disbelief.
+3. Magic has a real effect on people. It is not just an illusion as some of the misguided people said. In reality magic can kill, it can make people sick, it can separate between husband and wife and it can break up families. The proof: **"And [yet] they learn from them that by which they cause separation between a man and his wife."**
+4. No matter how strong the magic is: **"they do not harm anyone through it except by permission of Allāh"** and this returns you back to the principle that the plot of the shaytān is weak, no matter how strong the magic is.
+5. Magic is something that harms and never benefits. The proof: **"And the people learn what harms them and does not benefit them."** It harms the person who magic has been done to, it harms their families, it harms the community and it even harms the magician. It harms the soul and it harms the body. And we have heard of many magicians who were forced to do magic upon themselves to please the shaytān.
+
+
+As for protection from magic; the previously mentioned points about protection from the shaytān apply and in addition to them:
+
+1. Ruqyah. The important thing is that the effect of ruqyah is not from the recitation of the reader – it is from the speech of the Most High.
+2. Eating seven dates in the morning when you wake up. The Messenger of Allāh – may the peace and blessings of Allāh be upon him – said that whoever does that will not be harmed by magic on that day. There is some difference of opinion about the type of date. In some opinions ‘’Ajwah dates from ‘Aaliyat-ul-Madinah’ are mentioned, in others ‘Madinah dates’ and in others ‘dates’. It seems that the best opinion is to use ‘Ajwah dates from specific area of Madinah called ‘Aaliyat-ul-Madinah.If they are not available, then any ‘Ajwah dates. If they are not available, then any Madinah dates, and if not then any dates which are available, and Allāh knows best. It is very important that when doing this the person trusts in Allāh and believes what the Messenger of Allāh said – may the peace and blessings of Allāh be upon him.Allāh said about His Messenger,"Nor does he speak from [his own] desire. It is not but a revelation that is revealed."
+
+
+There are some other issues with regard to magic.
+
+1. You can never cure magic using magic. This is something that has become famous amongst the general population and it is the basis of many so-called ‘religious people’ who remove magic. They do so by making a counter agreement with the shaytān to remove the first magic. Anyone who Allāh has given the blessing of intelligence would realise that this is replying to disbelief with disbelief as Allāh says, "**And the people learn what harms them and does not benefit them."** 
+2. The ruling of watching magic, reading horoscopes, tarot cards, fortune-tellers etc. The Messenger of Allāh – may the peace and blessings of Allāh be upon him – said,*"Whoever goes to a fortune-teller and asks him about something, his prayer will not be accepted for forty days; and if he believes him then he has disbelieved in what was revealed to Muhammad."* Therefore, the ruling is as follows; whoever watches magic (including TV), reads a horoscope, goes to a fortune-teller, even out of curiosity, but does not believe in them, their prayer is not accepted for forty days – and it is still obligatory for them to pray. If they believe or are pleased with even a single word, they have committed disbelief; if they die upon that then they die as a non-Muslim and will not ever leave the hellfire. But what about magic on TV? Magic on TV is of two types: that which is known to be done by camera tricks, and that which is doubtful or believed to be real magic. As for the second type, the ruling is the same as going to a magician. As for magic that is known to be camera tricks, watching it is harām. This is because it leads to a love of magic and may even make a person think lightly of magic, or consider learning magic in the future. The general rule is that whatever leads to something takes the same ruling as the thing which it leads to – and therefore there is no doubt that it is harām.
+
+As for distinguishing a magician from an honest person who performs ruqyah, there are many signs – although they are not always easy to see and the best way is to avoid going to these people at all, or if you must do so, going to the people who are known for their love of the sunnah. From the signs of a magician are:
+• Asking names, especially the name of the sick person’s mother
+• Asking for huge amounts of money in order to cure
+• Giving charms, potions, and speaking words which are not understood
+• Asking for animals to be slaughtered, often in particular places
+• Asking for an item of the sick person or their family, such as clothes, hair etc.
+However, you must bear in mind that many magicians conceal these signs, and many of them are from the most ‘religious’ of people in their appearance. One of our teachers told us that there was a magician who used to pray five times every day in the Mosque. He used to come even before the mu’addhin. When he was caught they asked him about it and he replied that the shaytān ordered him to go and pray – but without wudoo’. In this way people are fooled into thinking these so called ‘healers’ are the friends of Allāh, when in fact they are from His greatest enemies.
+
+This is what Allāh has made easy for me to mention. I ask Him by every one of His Names; which He named Himself, or sent down in His book, or taught any of His servants, or kept concealed in the knowledge of the unseen which is with Him, to grant us the highest level of His paradise and to allow us to enter it without any punishment or reckoning. And I ask Him by the fact that His mercy encompasses every thing, to cure us all of our sicknesses – those in our bodies and those in our hearts – and to make our path easy for us, and to give us the strength to fight against magic and the evil magicians who practice it. He is able to do all things. May peace and blessings upon our Messenger Muhammad, and upon his family and his companions and all those who follow them until the Last Day.
+
+>**"Glorified be your Lord, the Lord of Honour and Power! (He is free) from what they attribute unto Him! And peace be upon the messengers. And praise to Allāh, Lord of the worlds."**
+
+Muhammad Tim Humble
