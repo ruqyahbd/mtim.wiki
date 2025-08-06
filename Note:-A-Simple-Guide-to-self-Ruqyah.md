@@ -23,11 +23,12 @@ Let’s begin.
 > **But he will not harm them at all except by permission of Allah.  
 > And upon Allah let the believers rely.**
 > 
-> **\[Al-Mujadila: Ayah 10\]**
+> **[Al-Mujadila: Ayah 10\]**
 
-## **There are 7 essential points that form the bases of getting out of every museebah (calamity) and that comes before seeking to do Ruqyah:**
+## 7 essential points
+ **There are 7 essential points that form the bases of getting out of every museebah (calamity) and that comes before seeking to do Ruqyah:**
 
-### **1\. Correct your Aqeedah**
+### **1. Correct your Aqeedah**
 
 Your _Aqeedah_ refers to: **what a Muslim believes in his heart about** **the matters which are known from the Quran and the Prophetic Sunnah, in acknowledgement of the truth of Allah and His Messenger. \[2\]**
 
@@ -46,25 +47,25 @@ What did Younus Alayhis Salaam do first when he was trapped in the belly of the 
 
 **And \[mention\] the man of the fish, when he went off in anger and thought that We would not decree \[anything\] upon him. And he called out within the** **darkness’s:**
 
-##  **لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ**
+ **لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ**
 
 **“There is no deity except You; exalted are You (free from any imperfections). Indeed, I have been of the wrongdoers.”**
 
 **So We responded to him and saved him from the distress.  
 And thus do We save the believers.**  
-**\[Surat Al Anbiya: Ayahs 87 and 88\]**
+**[Surat Al Anbiya: Ayahs 87 and 88\]**
 
 And what did Ayub Alayhis Salaam do first when he was inflicted with serious illness and was in great distress and worry? The first thing he called out was the statement of Aqeedah, of believing in the divine attributes of Allah of His Great Mercy. Allah mentions this incident in the Quran:
 
 **And (remember) Ayub (Job), when he cried to his Lord: “Verily, distress has seized me, and You are the Most Merciful of all those who show mercy.”**
 
 **So We answered his call, and We removed the distress that was on him, and We restored his family to him (that he had lost), and the like thereof along with them, as a mercy from Ourselves and a Reminder for all who worship Us.  
-\[Surat Al Anbiya: Ayahs 83 and 84\]**
+[Surat Al Anbiya: Ayahs 83 and 84]**
 
 And what did Zechariah Alayhis Salaam do first when he was in need of a child, a righteous heir and was in great distress and worry? The first thing he called out was the statement of Aqeedah, of believing in the divine attributes of Allah. Allah mentions this incident in the Quran:
 
-**And \[mention\] Zechariah, when he called to his Lord, “My Lord, do not leave me alone \[with no heir\], while you are the best of inheritors.” So We answered his call, and We bestowed upon him Yahya (John), and cured his wife (to bear a child) for him. Verily, they used to hasten on to do good deeds, and they used to call on Us with hope and fear, and used to humble themselves before Us.  
-\[Surat Al Anbiya: Ayahs 89 and 90\]**
+**And [mention] Zechariah, when he called to his Lord, “My Lord, do not leave me alone [with no heir], while you are the best of inheritors.” So We answered his call, and We bestowed upon him Yahya (John), and cured his wife (to bear a child) for him. Verily, they used to hasten on to do good deeds, and they used to call on Us with hope and fear, and used to humble themselves before Us.  
+[Surat Al Anbiya: Ayahs 89 and 90\]**
 
 The Ayah below summaries how important a pure, clean, doubtless Tawheed and Aqeedah is for ones security and guidance:
 
@@ -174,20 +175,19 @@ _allaahumma innee a‛oodhu bika minal-hammi wal-ḥazani, wal-‛ajzi wal-kasal
 O Allah, I seek refuge with You from anxiety, and sorrow, and weakness, and laziness, and miserliness, and cowardice, and the burden of debts and from being over powered by men.  
 [Bukhari No# 2893, 5425, 6363, 6369; Abu Dawud No# 1541; At-Tirmidhi No# 3484; An-Nasa’i No# 5449, 5450, 5453, 5476]
 
-### **6\. Patience in all its forms**
+### **6. Patience in all its forms**
 
 Tim Humble says that we have to show: “Patience in doing good deeds, to do the means to get out of the problem, avoiding sins, with regards to the decree of Allah.”
 
 Allah Subhanu wa Ta’ala says:
-
-**And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,  
+And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,  
 Who, when afflicted with calamity, say:  
 “Truly! To Allah we belong and truly, to Him we shall return.”  
 Those are the ones upon whom are blessings from their Lord and mercy.  
 And it is those who are the \[rightly\] guided.  
-\[Surat Al Baqarah: Ayahs 155-157\]**
+[Surat Al Baqarah: Ayahs 155-157\]
 
-### **7\. Tawakkul**
+### **7. Tawakkul**
 
 Tim Humble says, “Go and do. And then leave what you can’t control in the hands of Allah.”
 
@@ -204,7 +204,9 @@ Her sickness was a means for her to jannah.  
 
 All these 7 things require **knowledge** and **action**. From Surat Al Fatihah we learn that the Jews earned the wrath of Allah because they had the knowledge but they choose to do wrong and the Christians went astray because they choose to remain ignorant while thinking they were doing good. 
 
-### **Now once the above 7 points have been established in your life, the following 5 points have to be implemented:**
+## More Notable 5 points
+
+ **Now once the above 7 points have been established in your life, the following 5 points have to be implemented:**
 
 Firstly, Tim Humble starts with the importance of salat  as a means of protection, quoting the hadith of the difference between us and the disbelievers:
 
@@ -218,13 +220,13 @@ In Muslim (657) it is narrated that Jundub ibn ‘Abd-Allah said: The Messenger 
 
 Secondly, Tim Humble highlights the importance of reciting the prescribed Adhkaar (remembrance), from the Qur’an and Sunnah. Below are some of the very essential Adhkaar that a person must make it a habit to recite just like the Prophet Sallallahu Alayhi wa Sallam did.
 
-### **1\. The dhikr of the morning and the evening after Fajr and Asr.**
+### **1. The dhikr of the morning and the evening after Fajr and Asr.**
 
 Allah Subhanahu wa Ta’ala says:
 
 **“And remember your Lord by your tongue and within yourself, humbly and with fear without loudness in words in the mornings, and in the afternoons and be not of those who are neglectful.**  
 **Surely, those who are with your Lord (angels) are never too proud to perform acts of worship to Him, but they glorify His Praise and prostrate before Him”  
-\[Surat al-A‘raaf: Ayahs 205-206\].**
+[Surat al-A‘raaf: Ayahs 205-206].**
 
 It was narrated that Abaan ibn ‘Uthmaan (may Allah be pleased with him) said, narrating from ‘Uthmaan ibn ‘Affaan who said: I heard the Messenger of Allah (blessings and peace of Allah be upon him) say: “Whoever says **‘Bismillah illadhi la yadurru ma’a ismihi shay’un fi’l-ard wa la fi’l-sama’ wa huwa al-samee’ ul-‘aleem (In the name of Allah with Whose name nothing can harm on earth or in heaven, and He is the All-Hearing, All-Knowing)**’, three times, will not be stricken with a sudden affliction until morning comes, and whoever says them when morning comes will not be stricken with a sudden affliction until evening comes.”
 
@@ -246,8 +248,8 @@ Narrated by Abu Dawood (5082) and by at-Tirmidhi (3575), who said: It is hasan s
 
 Al-Mu’awwidhatayn refers to the last two Surahs in the Qur’an:
 
-*   Surat Al Falaq
-*   Surat An Naas
+* Surat Al Falaq
+* Surat An Naas
 
 ### **2. The dhikr after every Salah**
 
