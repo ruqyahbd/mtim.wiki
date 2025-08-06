@@ -6,7 +6,7 @@ _**Question**_
 
 Can ruqyah be performed without a person's knowledge? What do you advise when a patient refuses to recognise the problem, and refuses treatment?
 
-_**####Answer**_
+_**Answer**_
 
 One of the most difficult things that any raaqi faces is when the patient doesn't co-operate. We need to recognise that in most countries, ruqyah is not an generally accepted form of treatment, and there is no provision for forcing a person to have ruqyah treatment, in the way that a person would be sectioned and detained for medical treatment under mental health legislation. In most countries, forcing someone to have treatment in this way, or treating them without their consent is illegal, and doing so could put not only the patient in danger, but also the raaqi, and could lead to ruqyah being banned or restricted in that country. For this reason, we strongly advise that you do not in any way attempt to treat a patient without their knowledge and consent. 
 
