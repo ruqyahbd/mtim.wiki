@@ -2,6 +2,7 @@
 [title: Notes, Texts, and Audio for The Essentials Course]:/
 
 # Notes, Texts, and Audio for The Essentials Course
+(maybe all links are broken now)
 
 Please note that this page is being frequently updated, so please check back regularly. Pages can be printed using your browser's print functionality. Occasionally, old course notes and texts are updated with corrections and improvements, in which case the version number will change.
 
