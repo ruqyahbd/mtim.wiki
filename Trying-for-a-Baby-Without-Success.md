@@ -2,11 +2,11 @@
 [date: 2015-08-22]:/
 [title: Trying for a Baby Without Success]:/
 
-####Question
+_**Question**_
 
 A couple have been trying for a baby for a long period of time without success. They have been to doctors and tried various fertility treatments, but there seems to be no medical problem. Could this be related to the jinn? If so, what actions can they take to remedy the problem?
 
-####Answer
+_**Answer**_
 
 With regard to having children, the first step is to recognise that being able to successfully conceive is in the hands of Allāh alone. Allāh said:
 
