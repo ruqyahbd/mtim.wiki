@@ -5,16 +5,11 @@
 [order: 1]:/
 
 <div id="nav" class="no-print">
-<h3>Ruqyah, the Jinn, Magic, the Evil Eye, and Related Topics:</h3>
-<ul class="nav-menu">
-<li data-lift="xmenu?locgroup=ruqyah"><a href="#">Ruqyah</a></li>
-</ul>
-<p><a href="/">[Back to Notes Index]</a></p>
+<p><a href="https://github.com/ruqyahbd/mtim/wiki/Notes-index">[Back to Notes Index]</a></p>
 </div>
 
-<sup>Version 1.1</sup>
-
 # Introduction
+<sup>Version 1.1</sup>
 
 ## Who is Muhammad Tim?
 
