@@ -7,7 +7,6 @@
 <div id="nav" class="no-print">
 <p><a href="https://github.com/ruqyahbd/mtim/wiki/Notes-index">[Back to Notes Index]</a></p>
 </div>
-<sup>Version 0.1</sup>
 
 # An Introduction to Ruqyah
 
