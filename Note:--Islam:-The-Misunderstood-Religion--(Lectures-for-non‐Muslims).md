@@ -50,8 +50,7 @@ No. The only thing that represents Islam is Islamic scripture.
 As for Muslims they are human beings who choose to implement a certain amount of Islam, to a greater and lesser extend according to their own free choice. 
 Islam is a religion which does not advocate compulsion, it does not hold that people are to be compelled to do things, 
 except those things that are for the greater benefit of the society, as for the individual actions it is up to the individual. 
-This is especially true in the United Kingdom, because we live in a free and democratic society where people are not forced to do anything  and are free to say what they want, 
-and practice whatever religion they want.
+This is especially true in the United Kingdom, because we live in a free and democratic society where people are not forced to do anything  and are free to say what they want, and practice whatever religion they want.
 
  Every Muslim in the UK is going to apply Islam to a greater or a lesser degree according to their personal circumstances and according to their desires and their ends out of life. 
 Some people are very devout, practicing and traditional, some people are less so, some have a Muslim name and come from a Muslim ethnicity, but they don't identify with Islam at all. 
@@ -63,7 +62,8 @@ You have Islam with Christianity, Judaism, Hinduism, sexism, Buddhism and this m
 Forced marriage
 There are cultural practices that have nothing to do with Islam at all. One of them we're going to talk about is forced marriage. 
 This is a cultural practice which takes place in some Muslim countries, which has nothing to do with Islam, and Islam specifically prohibits and speaks against it. 
-Are there Muslims that force their daughters into marriage? 
+
+**Are there Muslims that force their daughters into marriage? **
 Yes. I would be lying if I would tell you otherwise. 
 I would suggest to you that there are also Christians and Jews and Hindus and Seeks who do exactly the same, because it is a cultural and not a religious practice. 
 For example if we look at south east Asia, it is common across all social and religious groups.
@@ -72,7 +72,8 @@ As for whether or not this or that Muslim implements what they are supposed to t
 that there are many people of different faiths who implement their religion to a greater or lesser degree. 
 My point is, don't judge Islam by what Muslims do, judge Islam by what the scripture says.
 I want to begin about the religious misunderstandings, not social issues but the pure concept of god, for Muslims. 
-About Allah and different iterations
+
+### About Allah and different iterations
 While I was doing my research for this seminar, I came across a number of things that are said about the Islamic concept of god. 
 The first is people from a Judeo-Christian background who say Muslims worship a different god. 
 Now I think most of you know, that Muslims call god Allah and the misconception that many people have is that Allah is a different god to the god Moses, Noah or Abraham. 
@@ -126,7 +127,8 @@ We believe it to be a holy place, but it certainly isn't worshiped. So when you 
 It think there are some satellite channels where people can see people praying in [...] I would recommend our non Muslim guests to see them pray. 
 You will see everybody facing one way and all of the bowing, standing, prostrating and sitting up in unison.  
 This is a sign of the unity and the common purpose of Islam to worship god.
-Differences and similarities between Islam Christianity and Judaism
+
+### Differences and similarities between Islam Christianity and Judaism
 One of the next misconceptions that I want to deal with is the issue that Islam is a new and completely separate religion from Christianity and Judaism. 
 I want to deal with this alongside a the misconception that there is no difference between them. We're told in the Quran that the prophet Mohamed, 
 peace be upon him, is told to say: I'm not something new among the messengers. 
@@ -155,7 +157,7 @@ The general concept is that most of these commandments are the same as we find i
 we'll see principles that are not taught in Islam and this is a matter of study and debate. Muslims are saying essentially, 
 it's the same in one way and it's different in another way, we believe in all of the people that Jews and Christians believe in, it's the same basic religion, but slightly different.
 
-### Muslims are all Arabs
+### Muslims are all Arabs?
 Another misconception is that Muslims are all Arabs, or all Muslims are foreign and they're saying what they have seen with their own eyes. 
 I went to Saudi Arabia to study in [...] for a while and in that city they invite people to study from all over the world, and they have over 100 ethnicities or nationalities, 
 most of which the people who come from them are from that original ethnicity. 
@@ -239,9 +241,11 @@ ________________________________________________________________________________
 ## Q & A
 
 We have a lot of questions and we have 15 minutes so I'm going to get through them by giving succinct answers. 
-I'm going to go through as many as possible. First question: The basis of Christianity is Jesus Christ whom Christians believe is god, 
-therefore can we say that Muslims and Christians have the same god? Very briefly, if you mean that Jesus is god,
- then no we don't believe in the same god, but if you believe in the creator of the heavens and earth then this is the same god. 
+I'm going to go through as many as possible. 
+
+**First question: The basis of Christianity is Jesus Christ whom Christians believe is god, therefore can we say that Muslims and Christians have the same god?**
+
+ Very briefly, if you mean that Jesus is god, then no we don't believe in the same god, but if you believe in the creator of the heavens and earth then this is the same god. 
 There is a similarity in the concept of god originally and a difference in the concept of Jesus as the son of god. 
 Where does the idea that events such as 9/11 are based on Islamic ideas come from? This is very easy to misunderstand because people who do such acts use Islam for their own aims,
 and in religion in general there have been people who misuse religion for their own aims and that is not permissible to do in Islam. 
@@ -254,11 +258,15 @@ and part of a legitimate army such as for example the police or the army. Why is
 In a short statement and a short time of only an hour, we wanted to give you a clearer statement. I give you a verse from the Quran, 
 but many of you may not understand what I'm getting at. If I was to quote all of the evidence for everything I would quote both the Quran and the prophet. 
 [...] Indeed that which the prophet Mohamed makes forbidden, is like what Allah makes forbidden. 
-If Allah is neither male nor female why do we use him? 
+
+**If Allah is neither male nor female why do we use him? **
+
 This is standard for Arabic language. Arabic isn't a language that has a word for it and we use it for things that don't have intelligence. 
 In the end it is not a respectable word to use for god and she would indicate god is feminine so he doesn't necessitate that god has a gender. 
 This is something that is a linguistic issue.
- Is there any reason for the separation between women and men and is it the same when Muslims pray? 
+
+** Is there any reason for the separation between women and men and is it the same when Muslims pray? **
+
 This is something that is mentioned in Islam not as an original ruling, but as a principle for stopping things that lead to things that are forbidden.
  In Islam there is a belief that if people mix and socialize in ways that they are not supposed to those may lead to relationships developing outside of marriage. 
 In with regard to prayer the men and the women prayed in the same room, they would not be mixed together in the same row, but they would be in the same room. 
@@ -270,8 +278,9 @@ I would refer you to talktoIslam.com. I apologize but I've got eight minutes.
 Can a Muslim woman be barefooted? 
 In all seriousness this is something that scholars disagreed over, I personally think it has to be covered. 
 
-What do Muslims think about organ donations? I
-slam allows organ donations within limits. There must be a real need for it, consent from the donor and it shouldn't cause any harm to him 
+**What do Muslims think about organ donations? **
+
+Islam allows organ donations within limits. There must be a real need for it, consent from the donor and it shouldn't cause any harm to him 
 and if the donor is dead it has to be done with utmost respect for the body. I highly recommend Islamqa.com,
  however there is no person who is perfect and this has something on it that I personally don't agree with. 
 Why do Muslims refer to themselves as slaves of god? 
@@ -279,27 +288,22 @@ In Islam the highest state you could reach is the state of servitude to god. As 
 because no human being is deserving of you dedicating your life to them such that your entire body and soul are given to them. 
 That's why slavery among human beings it is something that is dispraised. God is deserving of you dedicating your body and service,
  so the way that we understand this, the most frequent mention of the prophet is as our slave. 
-If I have to turn to a particular direction to pray does this mean this is the only place god is at?
+
+**If I have to turn to a particular direction to pray does this mean this is the only place god is at?**
+
  No. We have a verse in the Quran that says, wherever you turn your face you will find god. If a Muslim didn't know where [...] was, this is not a problem. 
 The prayer direction unifies the Muslims. God is above the heavens. I'll answer this question out of fairness and I will try to answer it in the most appropriate way possible.
 
- What does Islam think about gay people? 
+** What does Islam think about gay people? **
+
 It's become very difficult to express opposition to homosexuality without being considered to be an extremist. 
 Islam doesn't allow it and considers it to be sinful. It is difficult for me to say any more about this topic, it is an extremely sensitive topic. 
-In our life in the UK I've met many gay people, I had a good chat with Jonathan Miles, he is a gay man, 
-and we came across this topic and he was surprised that I told him he could become a Muslim. Islam doesn't approve of it, 
-however we certainly don't call forth any violence against gay people and this is illegal and we are required to abide by that. 
-Is it ok if another Muslim is believing something is not right in Islam but you keep quiet? In Islam you are required to advise your brothers and sisters, 
-you are required to prevent them from making mistakes. 
+In our life in the UK I've met many gay people, I had a good chat with Jonathan Miles, he is a gay man, and we came across this topic and he was surprised that I told him he could become a Muslim. Islam doesn't approve of it, however we certainly don't call forth any violence against gay people and this is illegal and we are required to abide by that. 
+Is it ok if another Muslim is believing something is not right in Islam but you keep quiet? In Islam you are required to advise your brothers and sisters, you are required to prevent them from making mistakes. 
 
-### What does Islam teach about forgiveness? 
-That god forgives everything if you repent from it, feel sorry for it and make right whatever wrong you have done. 
-A just god is the one who punishes those who deserve to be punished an forgives those who deserve to be forgiven. 
-Are there any circumstances whereby a man does not have to obey his mother? Only if his mother commands him to do something that is disobedience to god. 
-Anyone who commands you whoever they are to do something against god you're not allowed to do it. 
-If they are asking you to do something within the command of god then a person is required to obey them to the best of their ability. 
-If a woman is working in a certain profession that requires her to dress in an un-Islamic way... There is a rule about the necessity, 
-when there is a necessity to do something, Islam allows that, but it has to be judged whether or not is real or if a solution can be found.
+**What does Islam teach about forgiveness? **
+
+That god forgives everything if you repent from it, feel sorry for it and make right whatever wrong you have done. A just god is the one who punishes those who deserve to be punished an forgives those who deserve to be forgiven. Are there any circumstances whereby a man does not have to obey his mother? Only if his mother commands him to do something that is disobedience to god. Anyone who commands you whoever they are to do something against god you're not allowed to do it. If they are asking you to do something within the command of god then a person is required to obey them to the best of their ability. If a woman is working in a certain profession that requires her to dress in an un-Islamic way... There is a rule about the necessity, when there is a necessity to do something, Islam allows that, but it has to be judged whether or not is real or if a solution can be found.
 I really do apologies for zooming through the question, but that's the best that I could do in a very short time. 
 
 
