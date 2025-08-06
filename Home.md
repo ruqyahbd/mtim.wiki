@@ -11,27 +11,27 @@ This website is currently under development, with lots of changes planned in the
 
 Here is a selection of the most popular articles:
 
-* [Where Do I Start?](/posts/where-do-i-start)
+* [Where Do I Start?](https://github.com/ruqyahbd/mtim/wiki/Where-Do-I-Start%3F)
 
-* [7 Day Ruqyah Detox Programme - Shaykh 'Adil ibn Tahir al-Muqbil](/7dayrd)
+* [7 Day Ruqyah Detox Programme - Shaykh 'Adil ibn Tahir al-Muqbil](https://github.com/ruqyahbd/mtim/wiki/7-Day-Ruqyah-Detox-Program)
 
-* [Ruqyah Programme for Patients](/programme)
+* [Ruqyah Programme for Patients](https://github.com/ruqyahbd/mtim/wiki/Ruqyah-Programme-for-Patients)
 
-* [Simple Things to Protect Yourself from the Shaytaan](/protectys)
+* [Simple Things to Protect Yourself from the Shaytaan](https://github.com/ruqyahbd/mtim/wiki/Simple-Things-to-Protect-Yourself-from-the-Shaytaan)
 
-* [Ruqyah Audio](/audio)
+* [Ruqyah Audio](https://github.com/ruqyahbd/mtim/wiki/Ruqyah-Audio)
 
-* [A Response to Those Who Defend Ta'weez](/taweez)
+* [A Response to Those Who Defend Ta'weez](https://github.com/ruqyahbd/mtim/wiki/Response-to-Those-Who-Defend-Ta'weez)
 
-* [Dealing with Waswasah](/waswasah)
+* [Dealing with Waswasah](https://github.com/ruqyahbd/mtim/wiki/Dealing-with-Waswasah)
 
-* [An Advice to Those Suffering from Sickness and Black Magic](/anadvice)
+* [An Advice to Those Suffering from Sickness and Black Magic](https://github.com/ruqyahbd/mtim/wiki/An-Advice-Regarding-Sickness-&-Difficulty,-Especially-in-Relation-to-Magic-(part-1%E2%80%908))
 
-Please also check out the [notes section](http://notes.muhammadtim.com), currently in development.
+Please also check out the [notes section](https://github.com/ruqyahbd/mtim/wiki/Notes-index), currently in development.
 
-There's also a selection of [video lectures](/video), and you can [contact me](/contact).
+There's also a selection of [video lectures](https://github.com/ruqyahbd/mtim/wiki/Muhammad-Tim-Humble's-Video-Lectures), and you can [contact me](https://github.com/ruqyahbd/mtim/wiki/Contact-Muhammad-Tim-Humble).
 
-Finally, here is a selection of the last few blog posts, see the full [blog](/blog) for more:
+Finally, here is a selection of the last few blog posts, see the full [blog](#) for more:
 
 
 ***
