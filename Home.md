@@ -39,7 +39,6 @@ Finally, here is a selection of the last few blog posts, see the full [blog](htt
 <ul data-lift="blog.posts?max=3" style="list-style-type: none;">
     <li data-post="item">
         <h2><a data-post="link" href="#">Blog Post</a></h2>
-        <h4><span data-post="date">2012/12/14</span></h4>
         <div data-post="shortcontent">Post Content goes here</div>
         <div data-post="more"><a href="#">Read More...</a></div>
 				<hr/>
