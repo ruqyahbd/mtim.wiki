@@ -4,7 +4,8 @@
 [menu-locgroup: ruqyah]:/
 [order: 3]:/
 
-# 7 Day Ruqyah Detox Programme - Shaykh ‘Adil ibn Ṭahir al-Muqbil
+# 7 Day Ruqyah Detox Programme 
+_**- Shaykh ‘Adil ibn Ṭahir al-Muqbil**_
 
 **NOTE FOR RAMAḌĀN: There's no reason why you can't implement this programme in Ramaḍān, simply drink the mixture at maghrib, after *taraaweeḥ*, and before fajr, or as close as you can.**
 
@@ -70,4 +71,4 @@ At the beginning of the week, you need to do the following:
 2. On the second and third day, you may feel very ill. You may feel excessive tiredness, pain all over the body, or in certain places, or aches and pains as though you carried out strenuous exercise.
 3. By the fourth day, you may feel completely refreshed, as though you have a lot of energy - with the permission of Allah.
 4. The aches and pains will gradually go away, in shaa' Allah, over the course of the 7 days.
-5. {If the patient does not feel better, or the 7 day programme has resulted in a worsening of symptoms, then we advise to move on to the [full ruqyah programme](http://muhammadtim.com/programme), of which the 7 day programme is repeated 1-2 times a month, in addition to other ruqyah.}
+5. {If the patient does not feel better, or the 7 day programme has resulted in a worsening of symptoms, then we advise to move on to the [full ruqyah programme](https://github.com/ruqyahbd/mtim/wiki/Ruqyah-Programme-for-Patients), of which the 7 day programme is repeated 1-2 times a month, in addition to other ruqyah.}
