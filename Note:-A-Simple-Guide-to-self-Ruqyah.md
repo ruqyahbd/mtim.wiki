@@ -69,11 +69,11 @@ And what did Zechariah Alayhis Salaam do first when he was in need of a child, 
 The Ayah below summaries how important a pure, clean, doubtless Tawheed and Aqeedah is for ones security and guidance:
 
 **It is those who believe (in the Oneness of Allah and worship none but Him Alone) and confuse not their belief with Zulm (wrong i.e. by worshipping others besides Allah), for them (only) there is security and they are the guided.  
-\[Surat Al An’am: Ayah 82\]**
+[Surat Al An’am: Ayah 82]**
 
 > **Allah promises you security and guidance when your Aqeedah is correct.**  
 
-### **2\. Follow the correct Sunnah of the Prophet Mohammed Sallallahu Alayhi wa Sallam**
+### **2. Follow the correct Sunnah of the Prophet Mohammed Sallallahu Alayhi wa Sallam**
 
 If we don’t, then Allah warns us of the consequences:
 
@@ -101,7 +101,7 @@ What Allah said and what the Prophet said.
 
 With a saheeh isnaad or a hasan isnaad (reliable chain of narrations), or the ijmaa (consensus) of the ummah or the guidance of the companions RadhiAllahuAnhu especially those things which they agreed upon unanimously. Everything else is just an opinion.
 
-### **3\. Make sincere Tawbah**
+### **3. Make sincere Tawbah**
 
 Tim Humble says, “I have never seen cases cure faster than by doing this.”
 
@@ -119,7 +119,7 @@ Sincere Repentance: Must meet five conditions (in order to be accepted), which a
 4.  **Determination:** to not go back to doing that sin again in the future.
 5.  **The repentance should not occur before the time when its acceptance is terminated**, either by death or by the sun rising from the west. Allaah says: “Repentance is of no effect for those who commit sins constantly until when death faces one of them, he says: Verily I repent now.” The Prophet ( _sallAllaahu ‘alayhi wa sallam_) said: “Whoever repents before the sun rises from its west, Allaah will accept his repentance.” \[Reported by Muslim\]
 
-### 4\. Taqwa
+### 4. Taqwa
 
 What is Taqwa?
 
@@ -127,20 +127,17 @@ A  famous  successor  to the companions,  Ṭalq Ibn Ḥabīb, was  asked t
 
 > “Taqwá is that you act in obedience to Allah,  hoping for his mercy, upon a light from  Allah; and taqwá is that you leave acts of  disobedience to Allah out of fear of him, upon a light from Allah.”
 > 
-> **This narration was reported by  Ibn Abī Shaybah in “Kitāb al-Īmān” (no. 99) and al-Albānī  declared it to be authentic.**
+> This narration was reported by  Ibn Abī Shaybah in “Kitāb al-Īmān” (no. 99) and al-Albānī  declared it to be authentic.
 
 Allah Subhanahu wa Ta’ala says:
-
-**So be afraid of Allah; and Allah teaches you.**  
-**\[Surat Al Baqarah: Ayah 282\]**
+_So be afraid of Allah; and Allah teaches you._  
+[Surat Al Baqarah: Ayah 282\]
 
 And Allah explains how having Taqwa will help you get out of any calamity:
+_And whosoever fears Allah and keeps his duty to Him, He will make a way for him to get out (from every difficulty)._
+[Surat At Talaq: Ayah 2\]
 
-**And whosoever fears Allah and keeps his duty to Him,  
-He will make a way for him to get out (from every difficulty).**  
-**\[Surat At Talaq: Ayah 2\]**
-
-### **5\. Dhikr and Du’a**
+### **5. Dhikr and Du’a**
 
 Tim Humble says: “How many go from one place of the earth to the other while if they held their hands up to Allah in sincerity, Allah would answer them?”
 
@@ -156,27 +153,26 @@ Tim Humble recommends three dua’s to ward off a calamity by the permission of 
 
 1.  Dua made by Prophet Yunus Alayhis Sallam (may the peace and blessings of Allah be upon him) when he was in the belly of the whale:
     
-    ##  **لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ**
+    **لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ**
     
-    **“There is no deity except You; exalted are You (free from any imperfections). Indeed, I have been of the wrongdoers.”  
-    \[Surat Al Anbiya: Ayah 87\]**
+    “There is no deity except You; exalted are You (free from any imperfections). Indeed, I have been of the wrongdoers.”  
+    [Surat Al Anbiya: Ayah 87]
     
 2.  Dua made by Prophet Ayyub Alayhis Sallam (may the peace and blessings of Allah be upon him) during his affliction:
     
-    أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ  
-    **“Verily, distress has seized me,  
-    and You are the Most Merciful of all those who show mercy.”  
-    **\[Surat Al Anbiya: Ayah 83\]****
+    **أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ**  
+    “Verily, distress has seized me, and You are the Most Merciful of all those who show mercy.”  
+    [Surat Al Anbiya: Ayah 83]
     
 
 Dua of the Prophet Sallallaahu Alayhi was Sallam for distress:
 
-## اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ ، وَالْحَزَنِ ، والْعَجْزِ ، والْكَسَلِ ، والْبُخْلِ ، والْجُبْنِ ، وضَلَعِ الدَّيْنِ ، وغَلَبَةِ الرِّجَالِ
+**اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ ، وَالْحَزَنِ ، والْعَجْزِ ، والْكَسَلِ ، والْبُخْلِ ، والْجُبْنِ ، وضَلَعِ الدَّيْنِ ، وغَلَبَةِ الرِّجَالِ**
 
-**allaahumma innee a‛oodhu bika minal-hammi wal-ḥazani, wal-‛ajzi wal-kasali, wal-bukhli, wal-jubni, wa ḍala‛id-dayni, wa ghalabatir-rijaal**
+_allaahumma innee a‛oodhu bika minal-hammi wal-ḥazani, wal-‛ajzi wal-kasali, wal-bukhli, wal-jubni, wa ḍala‛id-dayni, wa ghalabatir-rijaal_
 
-**O Allah, I seek refuge with You from anxiety, and sorrow, and weakness, and laziness, and miserliness, and cowardice, and the burden of debts and from being over powered by men.  
-\[Bukhari No# 2893, 5425, 6363, 6369; Abu Dawud No# 1541; At-Tirmidhi No# 3484; An-Nasa’i No# 5449, 5450, 5453, 5476\]**
+O Allah, I seek refuge with You from anxiety, and sorrow, and weakness, and laziness, and miserliness, and cowardice, and the burden of debts and from being over powered by men.  
+[Bukhari No# 2893, 5425, 6363, 6369; Abu Dawud No# 1541; At-Tirmidhi No# 3484; An-Nasa’i No# 5449, 5450, 5453, 5476]
 
 ### **6\. Patience in all its forms**
 
@@ -215,7 +211,7 @@ Firstly, Tim Humble starts with the importance of salat  as a means of protecti
 Narrated Abdullah bin Buraidah narrated from his father that the Messenger of Allah (ﷺ) said: “The covenant between us and them is the Salat, so whoever abandons it he has committed disbelief.”‏
 
 Grade : Sahih (Darussalam)  
-Reference : Jami\` at-Tirmidhi 2621  
+Reference : Jami` at-Tirmidhi 2621  
 In-book reference : Book 40, Hadith 16
 
 In Muslim (657) it is narrated that Jundub ibn ‘Abd-Allah said: The Messenger of Allah Sallallahu Alayhi wa Sallam said: “Whoever prays Fajr is under the protection of Allah, so do not fall short with regard to the rights of Allah, for anyone who does that, Allah will seize him and will throw him on his face into the Fire of Hell.”
@@ -253,11 +249,11 @@ Al-Mu’awwidhatayn refers to the last two Surahs in the Qur’an:
 *   Surat Al Falaq
 *   Surat An Naas
 
-### **2\. The dhikr after every Salah**
+### **2. The dhikr after every Salah**
 
 Please refer to the following link of [duas.com](https://duas.com/dua/212/dua-and-remembrance-after-finishing-the-prayer-with-salaam-1)
 
-### **3\. The dhikr before you go to sleep**
+### **3. The dhikr before you go to sleep**
 
 ‘Ali ibn Abi Taalib (may Allaah be pleased with him), who said that Faatimah (upon whom be peace) came to the Prophet (peace and blessings of Allaah be upon him) and asked him for a servant. He said, “Shall I not tell you of something that is better for you than that? When you go to sleep, say **‘Subhaan Allaah’ thirty-three times, ‘Al-hamdu Lillah’ thirty-three times, and ‘Allaahu akbar’ thirty four times.”** (Reported by al-Bukhaari, 4943).  
   
@@ -303,7 +299,7 @@ Al-Nawawi (may Allaah have mercy on him) said in al-Adhkaar (221):
 
 “It is better for a person to do all that has been narrated of this matter, but if he cannot do that he should do whatever he is able to do.”
 
-### **4\. Daily adhkaar**
+### **4. Daily adhkaar**
 
 There are so many adhkaar for every possible situation. Such as for entering the masjid entering and leaving the home, entering and leaving the bathroom. Again, we recommend you to download the book _‘Fortress of the Muslim’_ as mentioned earlier.
 
@@ -317,7 +313,7 @@ In-book reference : Book 43, Hadith 323
 
 This above is just one example, for all these adkhaar, learn them, get them going in your life, step by step.
 
-### **5\. Protection of the house**
+### **5. Protection of the house**
 
 Tim Humble then proceeds to talk about the need to make the house a place that remembers Allah much. Some of the points he makes are:
 
@@ -385,15 +381,15 @@ You can use ruqyah audio to supplement your ruqyah, **but it does not count as 
 
 ## **Steps to perform ruqyah**
 
-1\. Purify your intention
+1. Purify your intention
 
-2\. Ask Allah Subhana hu wa Ta’ala for his aid.
+2. Ask Allah Subhana hu wa Ta’ala for his aid.
 
-3\. Begin by saying:
+3. Begin by saying:
 
-### **أعوذ بالله من الشيطان الرجيم بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم**
+**أعوذ بالله من الشيطان الرجيم بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم**
 
-4\. Every single day, a minimum of 45 minutes, by Tim’s experience, continue reading:
+4. Every single day, a minimum of 45 minutes, by Tim’s experience, continue reading:
 
 a) Surat Al Fatihah
 
@@ -464,7 +460,7 @@ _Aoodhu bi kalimaat-illaahit taammati min kulli shaytaanin wa haammatin wa min k
 
 _I seek refuge with the perfect words of Allah from every Shaytan and poisonous insect and from every envious eye._
 
-\[Ref: Narrated by Al Bukhari – Hadith no. 3191\]
+[Ref: Narrated by Al Bukhari – Hadith no. 3191\]
 
 l)
   
@@ -474,7 +470,7 @@ _Audhu bi kalimati’ llahi’t-tammati min ghadabihi wa iqabihi wa sharri ibadi
 
 _I seek refuge in the perfect words of Allah from His wrath and punishment, from the evil of His slaves and from the evil promptings of the devils and from their presence._
 
-\[Muwatta Maalik, Book 51, Hadith 9\]
+[Muwatta Maalik, Book 51, Hadith 9\]
 
 m)
 
@@ -484,7 +480,7 @@ _Bismillahi yubreeka wa min kulli daa’in yashfeeka wa min sharri haasidin iza 
 
 _In the name of Allah, may He cure you from all kinds of illnesses and safeguard you from the evil of a jealous one when he feels jealous and from everyone with the evil eye._ 
 
-\[Sahih Muslim, Book 26, 5424\]
+[Sahih Muslim, Book 26, 5424\]
 
 n)
 
@@ -557,7 +553,7 @@ The Prophet Sallallahu Alayhi wa Sallam told us that its recitation in a house k
 
 Abu Hurayrah reports that the Messenger of Allah (s.a.w.) said: “Do not make your houses like graves, for the Shaytan runs away from a house in which Surat al-Baqarah is recited.”
 
-\[Narrated by Muslim, 780\]
+[Narrated by Muslim, 780]
 
 If depends upon the seriousness of the situation. If it’s really serious than finish reciting the entire Surah along with your 45 minutes.
 
@@ -569,7 +565,7 @@ You generally rub the olive oil and and the water you either spray or drink.
 
 On Islamqa.info it says:
 
-He may also recite the above into water, some of which should be drunk by the person who has been affected by sihr, and he should wash with the rest, one or more times as needed. This will remove the sihr by Allah’s leave. This was mentioned by the scholars (may Allah have mercy on them), and by Shaykh ‘Abd al-Rahman ibn Hasan (may Allah have mercy on him) in Fath al-Majeed Sharh Kitab al-Tawheed, in (the chapter entitled) Bab Ma ja a fi’l-Nushrah, and by others. \[6\]
+He may also recite the above into water, some of which should be drunk by the person who has been affected by sihr, and he should wash with the rest, one or more times as needed. This will remove the sihr by Allah’s leave. This was mentioned by the scholars (may Allah have mercy on them), and by Shaykh ‘Abd al-Rahman ibn Hasan (may Allah have mercy on him) in Fath al-Majeed Sharh Kitab al-Tawheed, in (the chapter entitled) Bab Ma ja a fi’l-Nushrah, and by others. [6]
 
 There are healing benefits in oil, black seeds and honey.
 
@@ -577,28 +573,28 @@ About oil, the Messenger Sallallaahu alayhi Wasallam said:
 
 “Eat olive oil and anoint yourselves with it, for it is from a blessed tree.”
 
-\[Tirmidhi At’ima, 43\]
+[Tirmidhi At’ima, 43]
 
   
 “Eat olive oil with your bread, and oil yourselves with it, for it is from a blessed tree.”
 
-\[Ibn Maja, At’ima, 34\]
+[Ibn Maja, At’ima, 34]
 
 “Eat the oil and use it on your hair and skin, for it comes from a blessed tree.”
 
-\[Reported by al-Tirmidhi, 1775; see also Saheeh al-Jaami\]
+[Reported by al-Tirmidhi, 1775; see also Saheeh al-Jaami]
 
 About Black seeds, the Messenger Sallallahu Alayhi wa Sallam said:
 
 “In it there is healing for every disease, except as-saam.” Ibn Shihaab said: As-saam is death.
 
-\[Al-Bukhaari (5688) and Muslim (2215)\]
+[Al-Bukhaari (5688) and Muslim (2215)]
 
 About honey, Allah Subhanahu wa Ta’la has said:
 
 “And your Lord inspired the bees, saying: “Take you habitations in the mountains and in the trees and in what they erect. (68) “Then, eat of all fruits, and follow the ways of your Lord made easy (for you).” There comes forth from their bellies, **a drink of varying colour wherein is healing for men**. Verily, in this is indeed a sign for people who think”
 
-\[Surat al-Nahl : Ayahs 68-69\]
+[Surat al-Nahl : Ayahs 68-69]
 
 Abu Sa’id al-Khudri reported: A man came to the Prophet, peace and blessings be upon him, and he said, “My brother has diarrhea.” The Prophet said, “**Give him honey to drink**.” The man gave him honey to drink and he said, “I gave it to him but his diarrhea only got worse.” The Prophet said, “Allah told the truth and your brother’s stomach is mistaken.” He gave him more honey and get got better.
 
@@ -630,11 +626,9 @@ Tim Humble says about hijamah, “It’s more useful towards the end of the ruqy
 Tim Humble says “It is because Allah wants to test your iman as He promised He would do in the Quran.”
 
 **And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,  
-Who, when afflicted with calamity, say:  
-“Truly! To Allah we belong and truly, to Him we shall return.”  
-Those are the ones upon whom are blessings from their Lord and mercy.  
-And it is those who are the \[rightly\] guided.  
-\[Surat Al Baqarah: Ayahs 155-157\]**
+Who, when afflicted with calamity, say:  “Truly! To Allah we belong and truly, to Him we shall return.” 
+Those are the ones upon whom are blessings from their Lord and mercy. And it is those who are the [rightly] guided.  
+[Surat Al Baqarah: Ayahs 155-157]**
 
 
 ***
