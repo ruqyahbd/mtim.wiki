@@ -45,10 +45,10 @@ At the beginning of the week, you need to do the following:
 
 1. Sit down with the water and olive oil open in front of you. Read the following:
 
-       (a) [**al-Faatihah**](http://quran.com/1) - seven times is best, or three if you wish, because the Prophet ﷺ [approved of doing so](http://notes.muhammadtim.com/ruqyah/quranasacure).
-       (b) [**al-Baqarah**](http://quran.com/2) - once all the way through (If you are unable to read al-Baqarah, then read whatever is easy for you, or ask someone to read for you, if you struggle to read the Qur'an).
-       (c) **The last three surahs of the Qur'an: [al-Ikhlaaṣ](http://quran.com/112), [al-Falaq](http://quran.com/113), and [an-Naas](http://quran.com/114)** - three times each.
-       (d) **Aayat-ul-Kursi** [2:255](http://quran.com/2/255) - seven times is best, or three if you wish.
+  a. [**al-Faatihah**](http://quran.com/1) - seven times is best, or three if you wish, because the Prophet ﷺ [approved of doing so](http://notes.muhammadtim.com/ruqyah/quranasacure).
+  b. [**al-Baqarah**](http://quran.com/2) - once all the way through (If you are unable to read al-Baqarah, then read whatever is easy for you, or ask someone to read for you, if you struggle to read the Qur'an).
+  c. **The last three surahs of the Qur'an: [al-Ikhlaaṣ](http://quran.com/112), [al-Falaq](http://quran.com/113), and [an-Naas](http://quran.com/114)** - three times each.
+  d. **Aayat-ul-Kursi** [2:255](http://quran.com/2/255) - seven times is best, or three if you wish.
 
 2. Blow {as though you are spitting but without spittle}, either at the end of each sūrah, or after each aayah, or whenever it is easy for you, into the water and the olive oil {You can use smaller bottles and blow in each from time to time, or in all of them after each aayah or each sūrah, it's up to you. Perhaps it would be even more beneficial to read 2 litres at a time during the week, to get the most out of the reading}. When you have completed all of the reading, you are now prepared to begin the programme.
 
