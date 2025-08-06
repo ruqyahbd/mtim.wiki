@@ -4,6 +4,7 @@
 [order: 2]:/
 
 # Contact Me
+## Last update - Jun 13, 2016
 
 **Please read this carefully**
 
@@ -27,14 +28,15 @@ Muhammad Tim
 
 ***
 
-# OLD page update - Jul 14, 2015
+
+## OLD page update - Jul 14, 2015
 
 [title: Contact Muhammad Tim Humble - muhammadtim.com]:/
 [menu: Contact Me]:/
 [menu-locgroup: primary]:/
 [order: 3]:/
 
-#Contact Me
+# Contact Me
 
 One of the things I've tried to do of late is to streamline the way people contact me. For this reason, I've deleted my Facebook account, and I no longer use my old phone number on a regular basis (if you have it, then whatsapp is usually the best way to get in touch).
 
