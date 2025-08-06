@@ -2,9 +2,8 @@
 [date: 2015-08-22]:/
 [title: Ruqyah for Non-Muslims]:/
 
-A number of non-Muslims have contacted me asking about ruqyah, particularly those who believe in the existence of magic, and are looking for a cure. Below is an example of a reply that may be of benefit.
-
-***
+**A number of non-Muslims have contacted me asking about ruqyah, particularly those who believe in the existence of magic, and are looking for a cure. Below is an example of a reply that may be of benefit.**
+---
 
 It pains me to read that some of the problems that you are having have been caused by magic, and I ask Almighty God, whom there is no god except Him, to cure you with a cure that leaves no sickness, and to bless you and your family with guidance and happiness in this world and the next.
 
