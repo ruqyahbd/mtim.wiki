@@ -31,7 +31,7 @@ Please also check out the [notes section](https://github.com/ruqyahbd/mtim/wiki/
 
 There's also a selection of [video lectures](https://github.com/ruqyahbd/mtim/wiki/Muhammad-Tim-Humble's-Video-Lectures), and you can [contact me](https://github.com/ruqyahbd/mtim/wiki/Contact-Muhammad-Tim-Humble).
 
-Finally, here is a selection of the last few blog posts, see the full [blog](#) for more:
+Finally, here is a selection of the last few blog posts, see the full [blog](https://github.com/ruqyahbd/mtim?tab=readme-ov-file#-list-of-all-articles-and-pages) for more:
 
 
 ***
