@@ -2,11 +2,11 @@
 [date: 2015-08-13]:/
 [title: How Do I Know That My Treatment is Complete?]:/
 
-####Question
+_**Question**_
 
 I've been doing ruqyah for some time, and my symptoms have improved. How do I know when my treatment is complete, and when should I stop doing ruqyah?
 
-####Answer
+_**Answer**_
 
 In my opinion, ruqyah is only judged as having been completely successful when the person experiences no further symptoms, and has been blessed with complete relief from the particular problem that they were suffering from. This is something which usually happens in phases, and each phase has its own unique challenges. In some ways, the latter stages of treatment, when the patient is feeling better, is one of the most important times for ruqyah, and one of the times when people make the most mistakes.
 
