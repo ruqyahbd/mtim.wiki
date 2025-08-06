@@ -2,11 +2,11 @@
 [date: 2015-08-23]:/
 [title: How to Control Violent Jinn]:/
 
-#### Question
+_**Question**_
 
 How can a person performing ruqyah manage or control violent jinn?
 
-#### Answer
+_**Answer**_
 
 We seek refuge with Allāh from the evil that He has created, and we ask Allāh to protect us all from being overcome by our enemies.
 
